@@ -77,3 +77,11 @@ If source materials (images or text) are requested to be removed by copyright ho
 
 ## Citation
 If you find this repository useful, please consider giving a star ⭐ and citation:
+```
+@article{mr2bench,
+  title={MR $\^{} 2$-Bench: Going Beyond Matching to Reasoning in Multimodal Retrieval},
+  author={Zhou, Junjie and Liu, Ze and Xiong, Lei and Yao, Jin-Ge and Wang, Yueze and Xiao, Shitao and Lin, Fenfen and Chen, Miguel Hu and Dou, Zhicheng and Bao, Siqi and Lian, Defu, and Xiong, Yongping, and Liu, Zheng},
+  journal={arXiv preprint arXiv:2509.26378},
+  year={2025}
+}
+```

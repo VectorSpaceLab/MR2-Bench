@@ -23,7 +23,7 @@ Our dataset is under the CC-BY-NC-SA-4.0 license.
 
 We do not own the copyright of the source materials (images, text) used in this benchmark, which are derived from public datasets or online platforms like Stack Exchange. For the data used, we respect and acknowledge any copyrights of the original authors.
 
-If the original authors of the related works still believe that their content should be removed, please contact mr2benchmark@gmail.com or directly raise an issue.
+If the original authors of the related works still believe that their content should be removed, please raise an issue.
 
 ## Introduction
 [cite_start]We introduce **MR²-Bench**, the first benchmark designed to evaluate **reasoning-intensive multimodal retrieval**[cite: 8]. [cite_start]Existing benchmarks primarily test surface-level semantic matching, failing to assess the deeper reasoning required for complex real-world scenarios[cite: 7, 29]. [cite_start]MR²-Bench addresses this gap by providing tasks that require logical, spatial, and causal inference[cite: 9].

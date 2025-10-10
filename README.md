@@ -30,7 +30,7 @@ We introduce **MR²-Bench**, the first benchmark designed to evaluate **reasonin
 
 The benchmark includes **1,309 curated queries** across **3 meta-tasks** and **12 sub-tasks**. It features diverse data types, including natural images, diagrams, charts, and visual puzzles, moving beyond the typical natural images found in other benchmarks. Our evaluation of state-of-the-art models reveals a significant performance drop on MR²-Bench compared to existing benchmarks (e.g., a top model drops from 77.78% on MMEB to 9.91% on MR²-Bench in Recall@1), highlighting the need for more advanced reasoning-intensive retrievers. We anticipate that MR²-Bench will guide the community in developing more capable and robust multimodal retrieval systems.
 
-![Statistical Overview of our MR²-Bench. It shows visual examples from the three meta-tasks: Multimodal Knowledge Retrieval, Visual Illustration Search, and Visual Relation Reasoning.](./figs/overview.png)
+![Statistical Overview of our MR²-Bench. It shows visual examples from the three meta-tasks: Multimodal Knowledge Retrieval, Visual Illustration Search, and Visual Relation Reasoning.](./figs/comparison.png)
 
 ## 🏆 Mini-Leaderboard
 This table shows the average nDCG@10 scores across all 12 sub-tasks. For full results, please refer to our paper.
@@ -39,10 +39,11 @@ This table shows the average nDCG@10 scores across all 12 sub-tasks. For full re
 | --- | --- | --- |
 | Full Mark | - | 100 |
 | **_Multimodal Embedding Models_** | | |
-| Seed-1.6 | Multimodal | 30.68  |
+| Seed-1.6-Embedding | Multimodal | 30.68  |
 | MM-Embed | Multimodal | 30.23  |
-| VLM2Vec | Multimodal | 23.72  |
+| VLM2Vec-v2 | Multimodal | 23.72  |
 | GME | Multimodal | 21.59  |
+| BGE-VL | Multimodal | 19.53 |
 | CLIP | Multimodal | 18.59 |
 | **_Text Embedding Models (+Captions)_** | | |
 | ReasonIR + Captions | Textual (Reasoning) | 25.72  |
@@ -52,7 +53,7 @@ This table shows the average nDCG@10 scores across all 12 sub-tasks. For full re
 | BGE-M3 + Captions | Textual | 18.71  |
 
 
-## MR²-Bench Benchmark
+## MR²-Bench
 > Before you access our dataset, we kindly ask you to thoroughly read and understand the license outlined above. If you cannot agree to these terms, we request that you refrain from downloading our data.
 
 The annotation file is readily accessible at our [GitHub repository](https://github.com/VectorSpaceLab/MR2-Bench). For the full dataset including images, you can access it via this [<u>🤗 HF Link</u>](https://huggingface.co/datasets/JUNJIE99/MR2-Bench).
@@ -64,7 +65,7 @@ MR²-Bench encompasses three meta-tasks designed to test different facets of rea
 
 Examples of the tasks are displayed below.
 
-![Task Examples of our MR²-Bench.](./figs/dataset-examples.pdf)
+![Task Examples of our MR²-Bench.](./figs/dataset-examples.png)
 
 ## Evaluation
 Please refer to our [GitHub repository](https://github.com/VectorSpaceLab/MR2-Bench) for evaluation code and instructions.

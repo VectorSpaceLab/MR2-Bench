@@ -26,9 +26,9 @@ We do not own the copyright of the source materials (images, text) used in this 
 If the original authors of the related works still believe that their content should be removed, please raise an issue.
 
 ## Introduction
-We introduce **MR²-Bench**, the first benchmark designed to evaluate **reasoning-intensive multimodal retrieval** Existing benchmarks primarily test surface-level semantic matching, failing to assess the deeper reasoning required for complex real-world scenarios. MR²-Bench addresses this gap by providing tasks that require logical, spatial, and causal inference.
+We introduce **MR²-Bench**, the first benchmark designed to evaluate **reasoning-intensive multimodal retrieval**. Existing benchmarks primarily test surface-level semantic matching, failing to assess the deeper reasoning required for complex real-world scenarios. MR²-Bench addresses this gap by providing tasks that require logical, spatial, and causal inference.
 
-The benchmark includes **1,309 curated queries** across **12 sub-tasks** and **3 meta-tasks**. It features diverse data types, including natural images, diagrams, charts, and visual puzzles, moving beyond the typical natural images found in other benchmarks. Our evaluation of state-of-the-art models reveals a significant performance drop on MR²-Bench compared to existing benchmarks (e.g., a top model drops from 77.78% on MMEB to 9.91% on MR²-Bench in Recall@1), highlighting the need for more advanced reasoning-intensive retrievers. We anticipate that MR²-Bench will guide the community in developing more capable and robust multimodal retrieval systems.
+The benchmark includes **1,309 curated queries** across **3 meta-tasks** and **12 sub-tasks**. It features diverse data types, including natural images, diagrams, charts, and visual puzzles, moving beyond the typical natural images found in other benchmarks. Our evaluation of state-of-the-art models reveals a significant performance drop on MR²-Bench compared to existing benchmarks (e.g., a top model drops from 77.78% on MMEB to 9.91% on MR²-Bench in Recall@1), highlighting the need for more advanced reasoning-intensive retrievers. We anticipate that MR²-Bench will guide the community in developing more capable and robust multimodal retrieval systems.
 
 ![Statistical Overview of our MR²-Bench. It shows visual examples from the three meta-tasks: Multimodal Knowledge Retrieval, Visual Illustration Search, and Visual Relation Reasoning.](./figs/overview.png)
 
@@ -64,7 +64,7 @@ MR²-Bench encompasses three meta-tasks designed to test different facets of rea
 
 Examples of the tasks are displayed below.
 
-![Task Examples of our MR²-Bench.](./figs/task_example.png)
+![Task Examples of our MR²-Bench.](./figs/dataset-examples.pdf)
 
 ## Evaluation
 Please refer to our [GitHub repository](https://github.com/VectorSpaceLab/MR2-Bench) for evaluation code and instructions.

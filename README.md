@@ -9,12 +9,7 @@
     <a href="https://github.com/VectorSpaceLab/MR2-Bench">
         <img alt="Build" src="https://img.shields.io/badge/Github-Code-blue">
     </a>
-</p>
-<p align="center">
-    <a href="https://www.baai.ac.cn/">
-        <img alt="Build" src="https://img.shields.io/badge/BAAI-red">
-    </a>
-</p>
+
 
 This repo contains the annotation data and evaluation code for the paper "[MR²-Bench: Going Beyond Matching to Reasoning in Multimodal Retrieval](https://www.arxiv.org/pdf/2509.26378)".
 

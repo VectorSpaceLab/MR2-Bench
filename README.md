@@ -14,7 +14,7 @@
 This repo contains the annotation data and evaluation code for the paper "[MR²-Bench: Going Beyond Matching to Reasoning in Multimodal Retrieval](https://www.arxiv.org/pdf/2509.26378)".
 
 ## 🔔 News:
-- 🥳 10/10/2025: We have released the MR²-Bench [Benchmark](https://huggingface.co/datasets/JUNJIE99/MR2-Bench), [Paper](https://www.arxiv.org/pdf/2509.26378), and [Code](https://github.com/VectorSpaceLab/MR2-Bench)! 🔥
+- 🥳 `2025-10-24`: We have released the MR²-Bench [Benchmark](https://huggingface.co/datasets/JUNJIE99/MR2-Bench) and [Paper](https://www.arxiv.org/pdf/2509.26378)! 🔥
 
 ## License
 Our dataset is under the CC-BY-NC-SA-4.0 license.
